@@ -1,0 +1,6 @@
+model,layers,channels,activation,parameters,runs,mean_best_val_accuracy,std_best_val_accuracy,mean_train_seconds
+base,3,8-16-24,relu,16498,1,0.86,,125.95246950000023
+shallow,2,8-16,relu,9098,1,0.8386,,103.21707059999972
+wide,3,12-24-32,relu,25370,1,0.8584,,219.7832367999997
+leaky_relu,3,8-16-24,leaky_relu,16498,1,0.8598,,311.79228139999987
+tanh,3,8-16-24,tanh,16498,1,0.8504,,314.23813910000035

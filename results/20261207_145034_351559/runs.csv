@@ -1,0 +1,6 @@
+model,seed,parameters,best_epoch,best_val_accuracy,best_val_loss,train_seconds,checkpoint
+base,42,16498,9,0.86,0.40179849157333375,125.95246950000023,base_seed_42/best_model.npz
+shallow,42,9098,9,0.8386,0.4575609683513641,103.21707059999972,shallow_seed_42/best_model.npz
+wide,42,25370,9,0.8584,0.3961354964137077,219.7832367999997,wide_seed_42/best_model.npz
+leaky_relu,42,16498,9,0.8598,0.4016875790119171,311.79228139999987,leaky_relu_seed_42/best_model.npz
+tanh,42,16498,10,0.8504,0.41387757396698,314.23813910000035,tanh_seed_42/best_model.npz

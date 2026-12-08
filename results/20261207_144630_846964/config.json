@@ -1,0 +1,73 @@
+{
+  "epochs": 2,
+  "batch_size": 64,
+  "learning_rate": 0.01,
+  "split_seed": 42,
+  "seeds": [
+    42
+  ],
+  "models": {
+    "base": {
+      "channels": [
+        8,
+        16,
+        24
+      ],
+      "activation": "relu",
+      "pool_after": [
+        1,
+        2
+      ]
+    },
+    "shallow": {
+      "channels": [
+        8,
+        16
+      ],
+      "activation": "relu",
+      "pool_after": [
+        1,
+        2
+      ]
+    },
+    "wide": {
+      "channels": [
+        12,
+        24,
+        32
+      ],
+      "activation": "relu",
+      "pool_after": [
+        1,
+        2
+      ]
+    },
+    "leaky_relu": {
+      "channels": [
+        8,
+        16,
+        24
+      ],
+      "activation": "leaky_relu",
+      "pool_after": [
+        1,
+        2
+      ]
+    },
+    "tanh": {
+      "channels": [
+        8,
+        16,
+        24
+      ],
+      "activation": "tanh",
+      "pool_after": [
+        1,
+        2
+      ]
+    }
+  },
+  "quick": true,
+  "train_samples": 2048,
+  "val_samples": 512
+}

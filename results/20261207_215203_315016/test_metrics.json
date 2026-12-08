@@ -1,0 +1,9 @@
+{
+  "model": "wide",
+  "seed": 42,
+  "checkpoint": "wide_seed_42/best_model.npz",
+  "samples": 10000,
+  "loss": 0.2830956140518188,
+  "accuracy": 0.9011,
+  "errors": 989
+}
