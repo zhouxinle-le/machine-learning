@@ -1,9 +1,0 @@
-{
-  "model": "base",
-  "seed": 42,
-  "checkpoint": "base_seed_42/best_model.npz",
-  "samples": 10000,
-  "loss": 0.41646269969940186,
-  "accuracy": 0.8512,
-  "errors": 1488
-}
