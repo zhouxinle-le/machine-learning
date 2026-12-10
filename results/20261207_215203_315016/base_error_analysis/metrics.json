@@ -1,0 +1,10 @@
+{
+  "checkpoint": "exp_2\\results\\20261207_215203_315016\\base_seed_42\\best_model.npz",
+  "samples": 10000,
+  "test_loss": 0.30974048376083374,
+  "test_accuracy": 0.893,
+  "errors": 1070,
+  "occlusion_patch_size": 8,
+  "occlusion_fill": 0,
+  "nominal_grid_step": 4
+}
